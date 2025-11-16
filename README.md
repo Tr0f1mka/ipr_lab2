@@ -3,6 +3,7 @@
 
 <h2>Описание</h2>
 <p>Оболочка для работы с файлами(просмотр, перемещение, удаление, а также создание и распаковка архивов zip и tar.gz</p>
+<p>Контейнер на DockerHUB: https://hub.docker.com/repository/docker/tr0f1mka/mini-shell/general</p>
 
 <p>Поддерживает следующие команды:</p>
 <ul>
